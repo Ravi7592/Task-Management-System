@@ -3,7 +3,7 @@
 ## Setup
 
 ### 1. Database
-mysql -u root -p < database/schema.sql
+mysql -u root -p < database/dataschema.sql
 cd backend && npm run seed   # generates admin@test.com / 123456 with a real bcrypt hash
 
 ### 2. Backend
