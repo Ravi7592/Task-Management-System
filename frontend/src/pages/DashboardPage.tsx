@@ -20,7 +20,7 @@ export function DashboardPage() {
 
   return (
     <div className="dashboard-page">
-      <h1>Dashboard</h1>
+      <h1 className="dashBoard">Dashboard</h1>
       <div className="dashboard-grid">
         <StatCard label="Total Tasks" value={stats.total} variant="total" />
         <StatCard label="Pending" value={stats.pending} variant="pending" />

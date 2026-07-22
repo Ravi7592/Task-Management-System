@@ -1,5 +1,10 @@
+.dashBoard{
+  color: var(--color-text);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
 .dashboard-page {
   padding: 1.5rem;
+  color: var(--color-text);
 }
 
 .dashboard-grid {

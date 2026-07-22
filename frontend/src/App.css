@@ -15,3 +15,30 @@ body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background:
 .btn-danger { background: #fee2e2; color: #991b1b; }
 
 .error-text { color: #ef4444; }
+
+
+/* dark mode styling  */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-primary { background: var(--color-primary); color: var(--color-primary-text); }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+.btn-secondary { background: var(--color-secondary-bg); color: var(--color-secondary-text); }
+.btn-danger { background: var(--color-danger-bg); color: var(--color-danger-text); }
+
+.error-text { color: #ef4444; }

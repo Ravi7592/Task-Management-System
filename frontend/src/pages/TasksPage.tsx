@@ -40,7 +40,7 @@ export function TasksPage() {
   return (
     <div className="tasks-page">
       <div className="tasks-page-header">
-        <h1>Tasks</h1>
+        <h1  className="classPageTitle">Tasks</h1>
         <button className="btn btn-primary" onClick={openCreateModal}>+ New Task</button>
       </div>
 
