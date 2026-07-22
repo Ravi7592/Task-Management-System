@@ -1,5 +1,5 @@
 import { axiosClient } from './axiosClient';
-import { User } from '../types';
+import type { User } from '../types';
 
 interface LoginResponse {
   success: boolean;

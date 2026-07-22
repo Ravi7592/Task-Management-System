@@ -1,9 +1,12 @@
-import jwt from 'jsonwebtoken';
+import jwt, { SignOptions } from 'jsonwebtoken';
 import { env } from '../config/env';
 import { AuthTokenPayload } from '../types';
 
 export function signToken(payload: AuthTokenPayload): string {
-  return jwt.sign(payload, env.jwt.secret, { expiresIn: env.jwt.expiresIn });
+  const options: SignOptions = {
+    expiresIn: env.jwt.expiresIn as SignOptions['expiresIn'],
+  };
+  return jwt.sign(payload, env.jwt.secret, options);
 }
 
 export function verifyToken(token: string): AuthTokenPayload {

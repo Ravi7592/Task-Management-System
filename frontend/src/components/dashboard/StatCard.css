@@ -1,0 +1,26 @@
+.stat-card {
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  border-left: 4px solid #64748b;
+}
+
+.stat-card-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.stat-card-label {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.stat-card--total { border-left-color: #3b82f6; }
+.stat-card--pending { border-left-color: #f59e0b; }
+.stat-card--inProgress { border-left-color: #8b5cf6; }
+.stat-card--completed { border-left-color: #22c55e; }
+.stat-card--overdue { border-left-color: #ef4444; }

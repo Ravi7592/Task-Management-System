@@ -1,0 +1,28 @@
+.task-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.task-filters select,
+.task-filters-search {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.task-filters-search {
+  flex: 1;
+  min-width: 200px;
+}
+
+@media (max-width: 480px) {
+  .task-filters {
+    flex-direction: column;
+  }
+  .task-filters-search {
+    min-width: 100%;
+  }
+}
